@@ -273,6 +273,7 @@ Manual
 -   [chgrp](/cmd/c/chgrp.md): change group ownership
 -   [chmod](/cmd/c/chmod.md): change file mode bits
 -   [chown](/cmd/c/chown.md): change file owner & group
+-   [codex](/cmd/c/codex.md): control Codex remotely from an iPhone
 -   [column](/cmd/c/column.md): columnate lists
 -   [comm](/cmd/c/comm.md): compare two sorted files line by line
 -   [cp](/cmd/c/cp.md): copy files & directories
