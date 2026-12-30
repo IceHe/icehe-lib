@@ -16,14 +16,10 @@
   ],
   "main": "./index.html",
   "scripts": {
-    "preinstall": "npx only-allow pnpm",
     "start": "docsify serve -p 3100 ."
   },
   "dependencies": {
     "docsify": "^4.12.2",
     "docsify-cli": "^4.4.4"
-  },
-  "engines": {
-    "pnpm": ">=6"
   }
 }
